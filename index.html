@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio | Designer, Developer & Artist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">CREATIVE<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#work">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" id="about">
+        <div class="hero-grid">
+            <div class="hero-text">
+                <h1>Hi, I'm Sabahat.<br>I shape <span>Digital Art & Code</span>.</h1>
+                <p>A hybrid creator blending high-end Graphic Design, cutting-edge Web Development, and raw Fine Art to build unforgettable digital landscapes.</p>
+                <a href="#contact" class="btn">Let's Collaborate</a>
+            </div>
+            <div class="hero-img-container">
+                <img src="images/22222.png" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="expertise">
+        <h2 class="section-title">What I Do</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <h3>Graphic Design</h3>
+                <p>Brand identities, high-fidelity UI design, and marketing collateral designed to break through the digital noise.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Web Development</h3>
+                <p>Clean, semantic code using HTML5, CSS3, JavaScript, and modern frameworks built for flawless user experiences.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-palette"></i>
+                <h3>Digital & Fine Art</h3>
+                <p>Custom concept art, illustrations, and digital paintings used to give web projects an authentic, bespoke edge.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="work">
+        <h2 class="section-title">Selected Work</h2>
+        
+        <div class="portfolio-filters">
+            <button class="filter-btn active">All Projects</button>
+        </div>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=600&q=80" alt="Web Development Project">
+                <div class="portfolio-overlay">
+                    <span>Web Development</span>
+                    <h4>E-Commerce Dashboard</h4>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=600&q=80" alt="Graphic Design Project">
+                <div class="portfolio-overlay">
+                    <span>Graphic Design</span>
+                    <h4>Neo-Modern Branding</h4>
+                </div>
+            </div>
+
+            <div class="portfolio-item">
+                <img src="https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=600&q=80" alt="Digital Art Project">
+                <div class="portfolio-overlay">
+                    <span>Fine Art / Illustration</span>
+                    <h4>Surrealist Digital Painting</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Have a Vision?</h3>
+                <p>Whether you need a custom web application built from the ground up, a high-concept brand refresh, or bespoke art assets, let’s make it real.</p>
+                <div class="social-links">
+                    <a href="https://github.com/sabahatalikhan62-ux"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.behance.net/"><i class="fa-brands fa-behance"></i></a>
+                    <a href="https://www.instagram.com/itxx.m_s_/?next=%2Fitxx.m_s_"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                <div class="form-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Tell me about your project" required></textarea>
+                </div>
+                <button type="submit" class="btn" style="border:none; cursor:pointer;">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Creative Portfolio. Created with Code & Art.</p>
+    </footer>
+
+</body>
+</html>
